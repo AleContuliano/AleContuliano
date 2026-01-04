@@ -22,6 +22,7 @@
         <div class="language-selector">
             <span>ES</span> / <span>EN</span>
         </div>
+        <button id="register-btn">Registrar Visita</button>
     </header>
 
     <main>
@@ -49,5 +50,42 @@
         <!-- Más info y enlaces -->
     </footer>
 
+    <!-- Visitor Registration Modal -->
+    <div id="visit-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Registro de Visita</h2>
+            <form id="visit-form">
+                <input type="hidden" id="qr_source" name="qr_source">
+
+                <div class="form-group">
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre">
+                </div>
+
+                <div class="form-group">
+                    <label for="instagram">Instagram (opcional)</label>
+                    <input type="text" id="instagram" name="instagram" placeholder="@usuario">
+                </div>
+
+                <div class="form-group">
+                    <label for="primera_vez">¿Es tu primera vez aquí?</label>
+                    <select id="primera_vez" name="primera_vez">
+                        <option value="Si">Sí</option>
+                        <option value="No">No</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="origen">¿De dónde nos visitas?</label>
+                    <input type="text" id="origen" name="origen" placeholder="Ciudad / País">
+                </div>
+
+                <button type="submit" class="submit-btn">Registrar</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
 </body>
 </html>
